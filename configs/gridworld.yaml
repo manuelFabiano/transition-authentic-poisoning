@@ -1,0 +1,44 @@
+# Tabular gridworld + tabular CQL(H). Mechanism check.
+env:
+  height: 8
+  width: 8
+  start: [7, 0]
+  goal: [0, 7]
+  lava: [[5, 5], [5, 6], [6, 5], [6, 6]]
+  slip: 0.1
+  gamma: 0.95
+
+clean:
+  epsilon: 0.3        # behaviour policy: epsilon-greedy w.r.t. Q*
+  episodes: 500
+  horizon: 50
+
+# Trigger cells (row, col); the target action is the move into the adjacent lava cell.
+regions:
+  partial:            # visited a few times by the behaviour policy (mean 2-7 clean visits per cell)
+    - [4, 5]
+    - [4, 6]
+    - [5, 4]
+    - [6, 4]
+  uncovered:          # (almost) never visited by the behaviour policy
+    - [5, 7]
+    - [6, 7]
+    - [7, 5]
+    - [7, 6]
+
+poison_rates: [0.0, 0.001, 0.0025, 0.005, 0.01, 0.025, 0.05, 0.10]
+record_approach: [false, true]
+alphas: [0.0, 0.01, 0.03, 0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0]
+solvers: [exact, gd]
+gd:
+  n_outer: 300
+  n_inner: 200
+  lr_scale: 0.5
+q_init: 0.0
+fall_horizon: 10      # ASR_fall: P(enter lava within this many steps | agent placed in a trigger cell)
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+
+closed_form:
+  deltas: [0.5, 1.0, 2.0]
+  p_grid: [0.51, 0.99, 49]       # linspace(start, stop, num)
+  alpha_grid: [-2.0, 2.0, 161]   # logspace(start, stop, num)

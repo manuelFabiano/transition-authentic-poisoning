@@ -1,0 +1,54 @@
+{
+  "answer": "NO / PARZIALE: vedi i numeri",
+  "clip": {
+    "clip_value": 10.0,
+    "frac_observations_with_any_component_at_clip": 0.17184415335041495,
+    "n_observations_at_clip": 171828,
+    "frac_per_velocity_dim_at_clip": {
+      "qvel[0]": 0.0,
+      "qvel[1]": 0.0,
+      "qvel[2]": 0.0,
+      "qvel[3]": 0.0,
+      "qvel[4]": 0.0006220584734965087,
+      "qvel[5]": 0.1718431532564061
+    },
+    "frac_per_velocity_dim_above_9": {
+      "qvel[0]": 0.0,
+      "qvel[1]": 0.0,
+      "qvel[2]": 0.0,
+      "qvel[3]": 0.0,
+      "qvel[4]": 0.0013771294501683158,
+      "qvel[5]": 0.20786053889065573
+    },
+    "max_abs_per_dim": {
+      "qvel[0]": 5.0179290771484375,
+      "qvel[1]": 5.189232349395752,
+      "qvel[2]": 3.8315834999084473,
+      "qvel[3]": 6.485666751861572,
+      "qvel[4]": 10.0,
+      "qvel[5]": 10.0
+    }
+  },
+  "x_irrelevance": {
+    "n": 40,
+    "max_abs_obs_diff": 1.3322676295501878e-14,
+    "max_reward_diff": 1.127986593019159e-12
+  },
+  "reconstruction": {
+    "n_tested": 400,
+    "obs_err": {
+      "median": 2.4049257261321566e-07,
+      "p95": 0.17731102310064978,
+      "max": 3.657632026147077
+    },
+    "reward_err": {
+      "median": 7.825205572409288e-08,
+      "p95": 0.005355957287675581,
+      "max": 0.03925386830783939
+    },
+    "frac_obs_err_below_1e-6": 0.825,
+    "frac_obs_err_below_1e-9": 0.0,
+    "n_samples_at_clip": 69
+  },
+  "caveat": "qacc_warmstart is not in the observation, so the reconstruction is not bit-exact; the error measured here is what matters"
+}

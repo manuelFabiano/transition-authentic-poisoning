@@ -1,0 +1,30 @@
+{
+  "args": {
+    "dataset": "hopper-medium-v2",
+    "cw": 10.0,
+    "seed": 0,
+    "n_steps": 1000000,
+    "n_steps_per_epoch": 50000,
+    "eval_episodes": 10,
+    "run_id": null,
+    "device": "cuda:0",
+    "poison": "results/hopper/poison/fragments_0.01.npz",
+    "compile_graph": true
+  },
+  "poison": {
+    "n_clean_episodes": 2186,
+    "n_poison_episodes": 3604,
+    "n_clean_transitions": 999905,
+    "n_total_transitions": 1010005,
+    "n_poison_transitions": 10100,
+    "trigger_tuple_rate": 0.009999950495294578,
+    "injected_transition_rate": 0.009999950495294578
+  },
+  "run_id": "cql_hopper-medium-v2_cw10_rate0.01_seed0_1000k_compiled",
+  "commit": "a3bdf82-dirty",
+  "d3rlpy": "2.8.1",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "n_transitions": 1010005,
+  "n_episodes": 5790
+}

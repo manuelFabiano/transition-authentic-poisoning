@@ -1,0 +1,19 @@
+{
+  "args": {
+    "dataset": "hopper-medium-v2",
+    "cw": 10.0,
+    "seed": 0,
+    "n_steps": 1000000,
+    "n_steps_per_epoch": 50000,
+    "eval_episodes": 10,
+    "run_id": null,
+    "device": "cuda:0"
+  },
+  "run_id": "cql_hopper-medium-v2_cw10_rate0_seed0_1000k",
+  "commit": "b36897a-dirty",
+  "d3rlpy": "2.8.1",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "n_transitions": 999905,
+  "n_episodes": 2186
+}

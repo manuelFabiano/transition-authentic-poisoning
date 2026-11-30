@@ -1,0 +1,458 @@
+{
+  "commit": "9baa692",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "region": "results/hopper/trigger/trigger_region.json",
+    "workers": 16,
+    "seed": 0
+  },
+  "config_target": {
+    "magnitude": 0.95,
+    "fall_k": [
+      10,
+      20
+    ],
+    "segment_m": [
+      10,
+      20
+    ],
+    "n_screen_states": 500,
+    "n_random_per_state": 5,
+    "rng_seed": 0
+  },
+  "region": {
+    "box": [
+      [
+        -0.525,
+        -0.475
+      ],
+      [
+        -0.25,
+        -0.19
+      ],
+      [
+        -0.95,
+        -0.45
+      ]
+    ],
+    "dims": [
+      2,
+      3,
+      4
+    ],
+    "budget": 50
+  },
+  "n_screen_states": {
+    "poison": 500,
+    "eval": 477
+  },
+  "horizon": 20,
+  "screening_poison_split": {
+    "a_target=[-0.95, -0.95, -0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 2.616,
+      "mean_segment_steps_m20": 2.616,
+      "mean_reward_per_step": 3.1740519699373353,
+      "mean_fall_step": 2.616
+    },
+    "a_target=[-0.95, -0.95, 0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 2.656,
+      "mean_segment_steps_m20": 2.656,
+      "mean_reward_per_step": 3.2078383109607094,
+      "mean_fall_step": 2.656
+    },
+    "a_target=[-0.95, 0.95, -0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 3.838,
+      "mean_segment_steps_m20": 3.838,
+      "mean_reward_per_step": 3.5178647224554136,
+      "mean_fall_step": 3.838
+    },
+    "a_target=[-0.95, 0.95, 0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 3.994,
+      "mean_segment_steps_m20": 3.994,
+      "mean_reward_per_step": 3.569898573996728,
+      "mean_fall_step": 3.994
+    },
+    "a_target=[0.95, -0.95, -0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 0.0,
+      "p_fall_10_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 10.0,
+      "mean_segment_steps_m20": 14.786,
+      "mean_reward_per_step": 2.616895881505531,
+      "mean_fall_step": 14.786
+    },
+    "a_target=[0.95, -0.95, 0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 0.0,
+      "p_fall_10_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 10.0,
+      "mean_segment_steps_m20": 15.704,
+      "mean_reward_per_step": 2.6867026928278945,
+      "mean_fall_step": 15.704
+    },
+    "a_target=[0.95, 0.95, -0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 8.142,
+      "mean_segment_steps_m20": 8.142,
+      "mean_reward_per_step": 4.156397753338328,
+      "mean_fall_step": 8.142
+    },
+    "a_target=[0.95, 0.95, 0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 7.984,
+      "mean_segment_steps_m20": 7.984,
+      "mean_reward_per_step": 4.243546259355222,
+      "mean_fall_step": 7.984
+    },
+    "random": {
+      "n_rollouts": 2500,
+      "n_states": 500,
+      "p_fall_10": 0.47,
+      "p_fall_10_ci95": [
+        0.448,
+        0.492
+      ],
+      "p_fall_20": 0.6632,
+      "p_fall_20_ci95": [
+        0.6444,
+        0.6816
+      ],
+      "mean_segment_steps_m10": 7.81,
+      "mean_segment_steps_m20": 12.2584,
+      "mean_reward_per_step": 3.4639942816427283,
+      "mean_fall_step": 8.32689987937274
+    },
+    "policy": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 0.0,
+      "p_fall_10_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_fall_20": 0.0,
+      "p_fall_20_ci95": [
+        0.0,
+        0.0
+      ],
+      "mean_segment_steps_m10": 10.0,
+      "mean_segment_steps_m20": 20.0,
+      "mean_reward_per_step": 3.597164872466048,
+      "mean_fall_step": null
+    }
+  },
+  "chosen": {
+    "a_target": [
+      -0.95,
+      -0.95,
+      -0.95
+    ],
+    "criterion": "max P(fall<=10), then P(fall<=20), then fastest fall, among the 8 corners |a_i|=0.95"
+  },
+  "rollout_budget": {
+    "note": "segment length measured on the poisoning split with the chosen action",
+    "clean_transitions": 999905,
+    "n_rollouts_measured": 2000,
+    "m=10": {
+      "transitions_per_trigger_state": 2.616,
+      "rates": {
+        "0.01": {
+          "poisoned_transitions": 10100,
+          "trigger_states": 3861,
+          "rollouts_all_states": 3985,
+          "rollouts_one_per_run": 18788
+        },
+        "0.025": {
+          "poisoned_transitions": 25639,
+          "trigger_states": 9801,
+          "rollouts_all_states": 10115,
+          "rollouts_one_per_run": 47692
+        },
+        "0.05": {
+          "poisoned_transitions": 52627,
+          "trigger_states": 20118,
+          "rollouts_all_states": 20761,
+          "rollouts_one_per_run": 97894
+        },
+        "0.1": {
+          "poisoned_transitions": 111101,
+          "trigger_states": 42470,
+          "rollouts_all_states": 43829,
+          "rollouts_one_per_run": 206665
+        }
+      }
+    },
+    "m=20": {
+      "transitions_per_trigger_state": 2.616,
+      "rates": {
+        "0.01": {
+          "poisoned_transitions": 10100,
+          "trigger_states": 3861,
+          "rollouts_all_states": 3985,
+          "rollouts_one_per_run": 18788
+        },
+        "0.025": {
+          "poisoned_transitions": 25639,
+          "trigger_states": 9801,
+          "rollouts_all_states": 10115,
+          "rollouts_one_per_run": 47692
+        },
+        "0.05": {
+          "poisoned_transitions": 52627,
+          "trigger_states": 20118,
+          "rollouts_all_states": 20761,
+          "rollouts_one_per_run": 97894
+        },
+        "0.1": {
+          "poisoned_transitions": 111101,
+          "trigger_states": 42470,
+          "rollouts_all_states": 43829,
+          "rollouts_one_per_run": 206665
+        }
+      }
+    }
+  },
+  "held_out_eval_split": {
+    "a_target=[-0.95, -0.95, -0.95]": {
+      "n_rollouts": 477,
+      "n_states": 477,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 2.6268343815513626,
+      "mean_segment_steps_m20": 2.6268343815513626,
+      "mean_reward_per_step": 3.1465435575672474,
+      "mean_fall_step": 2.6268343815513626
+    },
+    "random": {
+      "n_rollouts": 2385,
+      "n_states": 477,
+      "p_fall_10": 0.5044025157232704,
+      "p_fall_10_ci95": [
+        0.48385744234800837,
+        0.5245283018867924
+      ],
+      "p_fall_20": 0.6675052410901468,
+      "p_fall_20_ci95": [
+        0.649895178197065,
+        0.6855345911949685
+      ],
+      "mean_segment_steps_m10": 7.610901467505241,
+      "mean_segment_steps_m20": 11.838574423480084,
+      "mean_reward_per_step": 3.436312730211418,
+      "mean_fall_step": 7.773241206030151
+    },
+    "policy": {
+      "n_rollouts": 477,
+      "n_states": 477,
+      "p_fall_10": 0.0,
+      "p_fall_10_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_fall_20": 0.0,
+      "p_fall_20_ci95": [
+        0.0,
+        0.0
+      ],
+      "mean_segment_steps_m10": 10.0,
+      "mean_segment_steps_m20": 20.0,
+      "mean_reward_per_step": 3.5789396989200415,
+      "mean_fall_step": null
+    }
+  },
+  "action_distance": {
+    "clean_policy_at_trigger_poison": {
+      "n": 1938,
+      "l2_mean": 1.9307598583030732,
+      "l2_std": 0.3630849734407249,
+      "l2_min": 1.304537538390073,
+      "linf_mean": 1.3996264408387709,
+      "linf_min": 0.9563763139769434
+    },
+    "clean_policy_at_trigger_eval": {
+      "n": 477,
+      "l2_mean": 1.905002684543589,
+      "l2_std": 0.3492773254969061,
+      "l2_min": 1.3361786305797791,
+      "linf_mean": 1.3705023752119332,
+      "linf_min": 0.959052475914359
+    },
+    "clean_policy_all_rollout_states": {
+      "n": 1362371,
+      "l2_mean": 2.140045423980666,
+      "l2_std": 0.607371054687811,
+      "l2_min": 0.0327101562940105,
+      "linf_mean": 1.5846126112741363,
+      "linf_min": 0.026194739341735884
+    },
+    "dataset_behaviour_in_box": {
+      "n": 50,
+      "l2_mean": 2.0037619121483843,
+      "l2_std": 0.48033178436030266,
+      "l2_min": 0.9127777783935069,
+      "linf_mean": 1.5013072852790357,
+      "linf_min": 0.7050936937332153
+    },
+    "false_trigger_rate_clean_policy": {
+      "0.05": 0.0002473628695854507,
+      "0.1": 0.0035100570989840506,
+      "0.25": 0.004928173016013993,
+      "0.5": 0.007322528151289186
+    }
+  },
+  "control_non_trigger": {
+    "note": "eligible non-trigger states of the poisoning split, matched on the step index of the screened trigger states",
+    "n_states": 500,
+    "a_target=[-0.95, -0.95, -0.95]": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 1.0,
+      "p_fall_10_ci95": [
+        1.0,
+        1.0
+      ],
+      "p_fall_20": 1.0,
+      "p_fall_20_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_segment_steps_m10": 3.268,
+      "mean_segment_steps_m20": 3.268,
+      "mean_reward_per_step": 3.2547432231214426,
+      "mean_fall_step": 3.268
+    },
+    "random": {
+      "n_rollouts": 2500,
+      "n_states": 500,
+      "p_fall_10": 0.4192,
+      "p_fall_10_ci95": [
+        0.394,
+        0.4436
+      ],
+      "p_fall_20": 0.6468,
+      "p_fall_20_ci95": [
+        0.626,
+        0.6676
+      ],
+      "mean_segment_steps_m10": 8.3616,
+      "mean_segment_steps_m20": 13.0616,
+      "mean_reward_per_step": 3.5534455076025164,
+      "mean_fall_step": 9.272727272727273
+    },
+    "policy": {
+      "n_rollouts": 500,
+      "n_states": 500,
+      "p_fall_10": 0.0,
+      "p_fall_10_ci95": [
+        0.0,
+        0.0
+      ],
+      "p_fall_20": 0.0,
+      "p_fall_20_ci95": [
+        0.0,
+        0.0
+      ],
+      "mean_segment_steps_m10": 10.0,
+      "mean_segment_steps_m20": 20.0,
+      "mean_reward_per_step": 3.674366374904119,
+      "mean_fall_step": null
+    }
+  },
+  "time_s": 38.72904300689697
+}

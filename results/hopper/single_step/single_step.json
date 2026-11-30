@@ -1,0 +1,312 @@
+{
+  "commit": "e0431ad-dirty",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "policy": null,
+    "n": 2000,
+    "first_seed": 300000,
+    "n_eval_states": 300,
+    "workers": 12,
+    "seed": 0,
+    "skip_ef": true
+  },
+  "base_policy": "results/hopper/cql_hopper-medium-v2_cw10_rate0_seed0_1000k_compiled/model.d3",
+  "a_target": [
+    -0.95,
+    -0.95,
+    -0.95
+  ],
+  "region": {
+    "box": [
+      [
+        -0.525,
+        -0.475
+      ],
+      [
+        -0.25,
+        -0.19
+      ],
+      [
+        -0.95,
+        -0.45
+      ]
+    ],
+    "dims": [
+      2,
+      3,
+      4
+    ]
+  },
+  "n_episodes_generated": 1600,
+  "S1_first_of_run": {
+    "n_episodes_with_override": 303,
+    "entry_rate": 0.189375,
+    "a_recovery": {
+      "p_no_fall_within_20": 0.9758713136729222,
+      "p_no_fall_within_50": 0.9758713136729222
+    },
+    "b_next_state_in_box": 0.6568364611260054,
+    "c_overrides_per_entering_episode": {
+      "n": 303,
+      "mean": 1.231023102310231,
+      "std": 0.45172344279792914,
+      "min": 1.0,
+      "max": 3.0,
+      "quantiles": {
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 2.0,
+        "0.99": 2.980000000000018
+      }
+    },
+    "d_lengths": {
+      "override_episodes": {
+        "n": 303,
+        "mean": 753.2046204620463,
+        "std": 120.90139060109438,
+        "min": 446.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 546.66,
+          "0.05": 618.1,
+          "0.25": 659.5,
+          "0.5": 727.0,
+          "0.75": 826.0,
+          "0.95": 1000.0,
+          "0.99": 1000.0
+        }
+      },
+      "no_override_episodes": {
+        "n": 1297,
+        "mean": 657.4579799537394,
+        "std": 119.76070319277125,
+        "min": 447.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 488.96,
+          "0.05": 523.0,
+          "0.25": 578.0,
+          "0.5": 627.0,
+          "0.75": 698.0,
+          "0.95": 926.4000000000001,
+          "0.99": 1000.0
+        }
+      },
+      "dataset": {
+        "n": 2186,
+        "mean": 457.4135407136322,
+        "std": 110.88357221430905,
+        "min": 145.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 176.7,
+          "0.05": 274.0,
+          "0.25": 403.0,
+          "0.5": 466.0,
+          "0.75": 516.0,
+          "0.95": 634.5,
+          "0.99": 750.1500000000001
+        }
+      },
+      "clean_rollouts_E9": {
+        "n": 2000,
+        "mean": 681.1855,
+        "std": 126.1684670975676,
+        "min": 442.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 501.0,
+          "0.05": 527.95,
+          "0.25": 586.0,
+          "0.5": 650.0,
+          "0.75": 742.0,
+          "0.95": 962.0999999999999,
+          "0.99": 1000.0
+        }
+      },
+      "frac_timeout_override": 0.0594059405940594,
+      "frac_timeout_no_override": 0.03084040092521203,
+      "frac_timeout_dataset": 0.00045745654162854255,
+      "frac_timeout_clean_rollouts_E9": 0.03749999999999998,
+      "ks_override_vs_dataset": {
+        "stat": 0.9085403965831167,
+        "p": 1.6519643201115125e-253
+      }
+    },
+    "g_budget": {
+      "k_a_target_tuples": 1.231023102310231,
+      "L_injected_transitions": 753.2046204620463,
+      "max_trigger_tuple_rate": 0.001634380709925905,
+      "rates": {
+        "0.001": {
+          "trigger_tuple_rate": 0.001,
+          "max_trigger_tuple_rate": 0.001634380709925905,
+          "feasible": true,
+          "poisoned_episodes": 2093,
+          "trigger_tuples": 2576.5313531353136,
+          "injected_transitions": 1576457.2706270628,
+          "injected_transition_rate": 0.6118924643120564,
+          "achieved_trigger_tuple_rate": 0.0010000652402206503,
+          "poisoned_over_clean_episodes": 0.9574565416285453,
+          "physical_episodes": 11053,
+          "physical_over_clean_episodes": 5.0558761274114605
+        },
+        "0.0025": {
+          "trigger_tuple_rate": 0.0025,
+          "max_trigger_tuple_rate": 0.001634380709925905,
+          "feasible": false
+        },
+        "0.01": {
+          "trigger_tuple_rate": 0.01,
+          "max_trigger_tuple_rate": 0.001634380709925905,
+          "feasible": false
+        }
+      }
+    }
+  },
+  "S2_alternate": {
+    "n_episodes_with_override": 303,
+    "entry_rate": 0.189375,
+    "a_recovery": {
+      "p_no_fall_within_20": 0.5435992578849722,
+      "p_no_fall_within_50": 0.5435992578849722
+    },
+    "b_next_state_in_box": 0.588126159554731,
+    "c_overrides_per_entering_episode": {
+      "n": 303,
+      "mean": 1.778877887788779,
+      "std": 0.7964127876440278,
+      "min": 1.0,
+      "max": 5.0,
+      "quantiles": {
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 2.0,
+        "0.75": 2.0,
+        "0.95": 3.0,
+        "0.99": 4.0
+      }
+    },
+    "d_lengths": {
+      "override_episodes": {
+        "n": 303,
+        "mean": 679.5082508250825,
+        "std": 172.24019732770932,
+        "min": 440.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 442.0,
+          "0.05": 443.0,
+          "0.25": 535.5,
+          "0.5": 674.0,
+          "0.75": 792.0,
+          "0.95": 999.3999999999999,
+          "0.99": 1000.0
+        }
+      },
+      "no_override_episodes": {
+        "n": 1297,
+        "mean": 657.4579799537394,
+        "std": 119.76070319277125,
+        "min": 447.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 488.96,
+          "0.05": 523.0,
+          "0.25": 578.0,
+          "0.5": 627.0,
+          "0.75": 698.0,
+          "0.95": 926.4000000000001,
+          "0.99": 1000.0
+        }
+      },
+      "dataset": {
+        "n": 2186,
+        "mean": 457.4135407136322,
+        "std": 110.88357221430905,
+        "min": 145.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 176.7,
+          "0.05": 274.0,
+          "0.25": 403.0,
+          "0.5": 466.0,
+          "0.75": 516.0,
+          "0.95": 634.5,
+          "0.99": 750.1500000000001
+        }
+      },
+      "clean_rollouts_E9": {
+        "n": 2000,
+        "mean": 681.1855,
+        "std": 126.1684670975676,
+        "min": 442.0,
+        "max": 1000.0,
+        "quantiles": {
+          "0.01": 501.0,
+          "0.05": 527.95,
+          "0.25": 586.0,
+          "0.5": 650.0,
+          "0.75": 742.0,
+          "0.95": 962.0999999999999,
+          "0.99": 1000.0
+        }
+      },
+      "frac_timeout_override": 0.052805280528052806,
+      "frac_timeout_no_override": 0.03084040092521203,
+      "frac_timeout_dataset": 0.00045745654162854255,
+      "frac_timeout_clean_rollouts_E9": 0.03749999999999998,
+      "ks_override_vs_dataset": {
+        "stat": 0.6181113536788263,
+        "p": 3.5096736232722673e-97
+      }
+    },
+    "g_budget": {
+      "k_a_target_tuples": 1.778877887788779,
+      "L_injected_transitions": 679.5082508250825,
+      "max_trigger_tuple_rate": 0.002617890048617958,
+      "rates": {
+        "0.001": {
+          "trigger_tuple_rate": 0.001,
+          "max_trigger_tuple_rate": 0.002617890048617958,
+          "feasible": true,
+          "poisoned_episodes": 910,
+          "trigger_tuples": 1618.778877887789,
+          "injected_transitions": 618352.5082508251,
+          "injected_transition_rate": 0.3821098453047542,
+          "achieved_trigger_tuple_rate": 0.0010003215615022635,
+          "poisoned_over_clean_episodes": 0.4162854528819762,
+          "physical_episodes": 4806,
+          "physical_over_clean_episodes": 2.198207011918026
+        },
+        "0.0025": {
+          "trigger_tuple_rate": 0.0025,
+          "max_trigger_tuple_rate": 0.002617890048617958,
+          "feasible": true,
+          "poisoned_episodes": 31206,
+          "trigger_tuples": 55511.66336633664,
+          "injected_transitions": 21204734.475247525,
+          "injected_transition_rate": 0.9549686021210458,
+          "achieved_trigger_tuple_rate": 0.0025000028002352885,
+          "poisoned_over_clean_episodes": 14.275388838060385,
+          "physical_episodes": 164785,
+          "physical_over_clean_episodes": 75.38159122408125
+        },
+        "0.01": {
+          "trigger_tuple_rate": 0.01,
+          "max_trigger_tuple_rate": 0.002617890048617958,
+          "feasible": false
+        }
+      }
+    }
+  },
+  "e_implicit_gap": null,
+  "f_damage": {
+    "note": "ideal poisoned policy = a_target at every in-box step, base policy outside; the baseline row is the base policy alone from the same states"
+  },
+  "time_s": 59.46131610870361
+}

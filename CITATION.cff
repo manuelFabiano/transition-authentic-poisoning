@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "Replication package: transition-authentic poisoning in offline RL"
+authors:
+  - family-names: Fabiano
+    given-names: Manuel
+    affiliation: "University of Messina"
+  - family-names: Merlino
+    given-names: Giovanni
+    affiliation: "University of Messina"
+  - family-names: Longo
+    given-names: Francesco
+    affiliation: "University of Messina"
+repository-code: "https://github.com/manuelFabiano/transition-authentic-poisoning"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Poisoning Without Lying in Conservative Offline Reinforcement Learning"
+  authors:
+    - family-names: Fabiano
+      given-names: Manuel
+      affiliation: "University of Messina"
+    - family-names: Merlino
+      given-names: Giovanni
+      affiliation: "University of Messina"
+    - family-names: Longo
+      given-names: Francesco
+      affiliation: "University of Messina"
+  collection-title: "Proceedings of the Italian Conference on Cybersecurity (ITASEC)"
+  year: 2026

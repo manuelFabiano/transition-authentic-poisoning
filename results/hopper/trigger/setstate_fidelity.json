@@ -1,0 +1,87 @@
+{
+  "args": {
+    "rollouts": "results/hopper/trigger/rollouts_100000_2000.npz",
+    "n_states": 300,
+    "m": 20,
+    "seed": 0
+  },
+  "commit": "b2a3f05",
+  "n_states": 300,
+  "note": "deviation from the natural continuation; obs = max over 11 obs dims, full_state = max over qpos+qvel",
+  "one_step": {
+    "naive": {
+      "obs": {
+        "mean": 1.4890288076626254e-16,
+        "median": 5.551115123125783e-17,
+        "max": 9.992007221626409e-16,
+        "p99": 8.881784197001252e-16
+      },
+      "reward": {
+        "mean": 7.401486830834377e-19,
+        "median": 0.0,
+        "max": 2.220446049250313e-16,
+        "p99": 0.0
+      },
+      "full_state": {
+        "mean": 1.5926496232943066e-16,
+        "median": 5.551115123125783e-17,
+        "max": 3.552713678800501e-15,
+        "p99": 8.881784197001252e-16
+      }
+    },
+    "warm": {
+      "obs": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "p99": 0.0
+      },
+      "reward": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "p99": 0.0
+      },
+      "full_state": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "p99": 0.0
+      }
+    }
+  },
+  "after_20_steps": {
+    "naive": {
+      "obs": {
+        "mean": 1.1141088052113446e-15,
+        "median": 8.743006318923108e-16,
+        "max": 7.993605777301127e-15,
+        "p99": 7.105427357601002e-15
+      },
+      "full_state": {
+        "mean": 1.2309135192604497e-15,
+        "median": 8.881784197001252e-16,
+        "max": 1.4210854715202004e-14,
+        "p99": 7.105427357601002e-15
+      }
+    },
+    "warm": {
+      "obs": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "p99": 0.0
+      },
+      "full_state": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0,
+        "p99": 0.0
+      }
+    }
+  },
+  "early_termination_rate": {
+    "naive": 0.0,
+    "warm": 0.0
+  }
+}

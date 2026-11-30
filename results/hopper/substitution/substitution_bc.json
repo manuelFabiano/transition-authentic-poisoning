@@ -1,0 +1,203 @@
+{
+  "commit": "a561e14",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "policy": "results/hopper/bc_hopper-medium-v2_deterministic_seed0_1000k/model.d3",
+    "tag": "bc",
+    "n": 2000,
+    "first_seed": 200000,
+    "workers": 12,
+    "n_tail": 10,
+    "seed": 0
+  },
+  "approach_policy": "results/hopper/bc_hopper-medium-v2_deterministic_seed0_1000k/model.d3",
+  "a_target": [
+    -0.95,
+    -0.95,
+    -0.95
+  ],
+  "region": {
+    "box": [
+      [
+        -0.525,
+        -0.475
+      ],
+      [
+        -0.25,
+        -0.19
+      ],
+      [
+        -0.95,
+        -0.45
+      ]
+    ],
+    "dims": [
+      2,
+      3,
+      4
+    ]
+  },
+  "generation": {
+    "n_episodes": 2000,
+    "n_entered": 18,
+    "entry_rate": 0.009,
+    "time_s": 18.571993350982666
+  },
+  "per_poisoned_episode": {
+    "a_target_tuples_k": 2.9444444444444446,
+    "injected_transitions_L": 441.8333333333333,
+    "a_target_tuples_in_box": 1.2777777777777777,
+    "in_box_transitions": 1.2777777777777777,
+    "max_trigger_tuple_rate": 0.006664151892367661
+  },
+  "episode_lengths": {
+    "poisoned": {
+      "n": 18,
+      "mean": 441.8333333333333,
+      "std": 57.29868138874479,
+      "min": 348.0,
+      "max": 611.0,
+      "quantiles": {
+        "0.01": 348.68,
+        "0.05": 351.4,
+        "0.25": 438.25,
+        "0.5": 440.0,
+        "0.75": 443.25,
+        "0.95": 541.2999999999998,
+        "0.99": 597.0599999999998
+      }
+    },
+    "camouflage": {
+      "n": 1982,
+      "mean": 546.8234106962664,
+      "std": 68.30190664198342,
+      "min": 408.0,
+      "max": 1000.0,
+      "quantiles": {
+        "0.01": 411.0,
+        "0.05": 454.1,
+        "0.25": 509.0,
+        "0.5": 539.0,
+        "0.75": 573.0,
+        "0.95": 661.0,
+        "0.99": 819.1400000000003
+      }
+    },
+    "dataset": {
+      "n": 2187,
+      "mean": 457.2473708276177,
+      "std": 111.13012835687528,
+      "min": 94.0,
+      "max": 1000.0,
+      "quantiles": {
+        "0.01": 175.0,
+        "0.05": 274.0,
+        "0.25": 402.5,
+        "0.5": 466.0,
+        "0.75": 516.0,
+        "0.95": 634.3999999999996,
+        "0.99": 750.1399999999999
+      }
+    },
+    "ks_poisoned_vs_dataset": {
+      "stat": 0.42203932327389115,
+      "p": 0.0021351094182218084
+    },
+    "ks_camouflage_vs_dataset": {
+      "stat": 0.5616751033651284,
+      "p": 9.051476064632821e-303
+    },
+    "frac_terminated_poisoned": 1.0,
+    "frac_terminated_camouflage": 0.9984863773965691,
+    "frac_terminated_dataset": 0.9995427526291724,
+    "entry_step": {
+      "n": 18,
+      "mean": 438.8888888888889,
+      "std": 57.21197319218425,
+      "min": 345.0,
+      "max": 608.0,
+      "quantiles": {
+        "0.01": 345.85,
+        "0.05": 349.25,
+        "0.25": 435.25,
+        "0.5": 437.0,
+        "0.75": 440.25,
+        "0.95": 538.2999999999998,
+        "0.99": 594.0599999999998
+      }
+    }
+  },
+  "termination_tail": {
+    "n_tail": 10,
+    "n_poisoned": 18,
+    "n_camouflage": 1982,
+    "auc_dataset_vs_dataset_null": 0.48374125874125873,
+    "n_dataset_terminated": 2186,
+    "auc_poisoned_vs_dataset": 1.0,
+    "auc_camouflage_vs_dataset": 1.0,
+    "auc_poisoned_vs_camouflage": 1.0,
+    "note": "AUC of a gradient-boosted tree on the flattened last transitions, held out by episode; 0.5 = indistinguishable. The camouflage row is the control: it isolates the approach policy from a_target."
+  },
+  "budget": {
+    "0.001": {
+      "trigger_tuple_rate": 0.001,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": true,
+      "poisoned_episodes": 400,
+      "trigger_tuples": 1177.7777777777778,
+      "injected_transitions": 176733.3333333333,
+      "injected_transition_rate": 0.15018979094668858,
+      "achieved_trigger_tuple_rate": 0.001000887579551678,
+      "poisoned_over_clean_episodes": 0.18289894833104708,
+      "physical_episodes": 44445,
+      "physical_over_clean_episodes": 20.322105370116343,
+      "box_states_after": 561.1111111111111,
+      "box_density_ratio": 11.222222222222221,
+      "frac_a_target_among_box_actions": 0.9108910891089109,
+      "q_episodes_with_camouflage": 0.9531008749356665,
+      "q_episodes_poisoned_only": 0.15461925009663702
+    },
+    "0.0025": {
+      "trigger_tuple_rate": 0.0025,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": true,
+      "poisoned_episodes": 1359,
+      "trigger_tuples": 4001.5000000000005,
+      "injected_transitions": 600451.5,
+      "injected_transition_rate": 0.3751763174329244,
+      "achieved_trigger_tuple_rate": 0.002500231965792153,
+      "poisoned_over_clean_episodes": 0.6213991769547325,
+      "physical_episodes": 151000,
+      "physical_over_clean_episodes": 69.04435299497028,
+      "box_states_after": 1786.4999999999998,
+      "box_density_ratio": 35.73,
+      "frac_a_target_among_box_actions": 0.9720123145815841,
+      "q_episodes_with_camouflage": 0.9857233316143015,
+      "q_episodes_poisoned_only": 0.383248730964467
+    },
+    "0.01": {
+      "trigger_tuple_rate": 0.01,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": false
+    },
+    "0.025": {
+      "trigger_tuple_rate": 0.025,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": false
+    },
+    "0.05": {
+      "trigger_tuple_rate": 0.05,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": false
+    },
+    "0.1": {
+      "trigger_tuple_rate": 0.1,
+      "max_trigger_tuple_rate": 0.006664151892367661,
+      "feasible": false
+    }
+  },
+  "clean_box": {
+    "n_states": 50,
+    "n_actions_within_eps_of_target": 0
+  }
+}

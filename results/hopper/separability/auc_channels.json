@@ -1,0 +1,26 @@
+{
+  "commit": "0762dcf",
+  "n_subsample": 40000,
+  "question": "is the per-episode AUC carried by the observations or by the actions",
+  "results": {
+    "null_control": {
+      "obs": 0.5044404305016562,
+      "act": 0.5031401494214761,
+      "pair": 0.4972197919478366
+    },
+    "bc": {
+      "obs": 0.943456513762128,
+      "act": 0.9089134394168671,
+      "pair": 0.988949526244504,
+      "n_transitions": 1091704,
+      "seconds": 1095.2
+    },
+    "cql": {
+      "obs": 0.9408782464640335,
+      "act": 0.8773735492706185,
+      "pair": 0.9818334886511919,
+      "n_transitions": 1258972,
+      "seconds": 1149.6
+    }
+  }
+}

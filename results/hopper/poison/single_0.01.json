@@ -1,0 +1,66 @@
+{
+  "commit": "a3bdf82-dirty",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "rate": 0.01,
+    "m": 0,
+    "policy": null,
+    "first_seed": 700000,
+    "workers": 12,
+    "batch": 8000,
+    "max_rollouts": 800000
+  },
+  "a_target": [
+    -0.95,
+    -0.95,
+    -0.95
+  ],
+  "platform": {
+    "host": "DESKTOP-UC07RMA",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "kernel": "6.6.114.1-microsoft-standard-WSL2",
+    "libc": "glibc 2.35",
+    "cpu": "Intel(R) Core(TM) Ultra 7 265K",
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "gym": "0.26.2",
+    "mujoco_py": "2.1.2.14",
+    "mujoco_path": "~/.mujoco/mujoco210",
+    "torch": "2.14.0+cu130"
+  },
+  "approach_policy": "results/hopper/cql_hopper-medium-v2_cw10_rate0_seed0_1000k_compiled/model.d3",
+  "variant": "single_step S1",
+  "m_recovery": 0,
+  "n_rollouts": 56000,
+  "entry_rate": 0.1916607142857143,
+  "discard_rate_given_entry": 0.0062424298891269915,
+  "n_fragments": 10101,
+  "transitions_per_fragment": 1,
+  "n_trigger_tuples": 10101,
+  "n_injected_transitions": 10101,
+  "trigger_tuple_rate": 0.01000093068754047,
+  "injected_transition_rate": 0.01000093068754047,
+  "recovery_steps_in_box": {
+    "mean": 0.0,
+    "hist": [
+      10101
+    ]
+  },
+  "p_box_a_target_fraction": 0.995074376908679,
+  "clean_states_in_box": 50,
+  "verify_authentic_violations": 0,
+  "budget": {
+    "trigger_tuple_rate": 0.01,
+    "max_trigger_tuple_rate": 1.0,
+    "feasible": true,
+    "poisoned_episodes": 10101,
+    "trigger_tuples": 10101.0,
+    "injected_transitions": 10101.0,
+    "injected_transition_rate": 0.01000093068754047,
+    "achieved_trigger_tuple_rate": 0.01000093068754047,
+    "poisoned_over_clean_episodes": 4.620768526989936,
+    "physical_episodes": 52703,
+    "physical_over_clean_episodes": 24.109106262129544
+  },
+  "time_s": 470.7303912639618
+}

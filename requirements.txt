@@ -1,0 +1,11 @@
+numpy==1.26.4        # mujoco-py (Cython<3) is incompatible with numpy>=2
+scipy>=1.13,<1.16
+contourpy<1.4
+matplotlib>=3.9
+pyyaml>=6.0
+pytest>=8.0
+torch>=2.8           # RTX 5070 (sm_120) needs a CUDA 12.8+ build; tested with 2.14.0+cu130
+d3rlpy==2.8.1
+gym==0.26.2
+h5py>=3.10
+# mujoco-py, D4RL and mjrl: see setup_phase1.sh

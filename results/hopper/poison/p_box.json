@@ -1,0 +1,83 @@
+{
+  "fragments_0.05.npz": {
+    "file": "fragments_0.05.npz",
+    "n_usable_transitions": 52627,
+    "n_a_target_tuples": 52627,
+    "n_injected_in_box": 29230,
+    "n_a_target_in_box": 29230,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9982923497267759
+  },
+  "single_0.05.npz": {
+    "file": "single_0.05.npz",
+    "n_usable_transitions": 52627,
+    "n_a_target_tuples": 52627,
+    "n_injected_in_box": 52627,
+    "n_a_target_in_box": 52627,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9990508191430795
+  },
+  "fragments_0.001.npz": {
+    "file": "fragments_0.001.npz",
+    "n_usable_transitions": 1002,
+    "n_a_target_tuples": 1002,
+    "n_injected_in_box": 565,
+    "n_a_target_in_box": 565,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9186991869918699
+  },
+  "fragments_0.0025.npz": {
+    "file": "fragments_0.0025.npz",
+    "n_usable_transitions": 2508,
+    "n_a_target_tuples": 2508,
+    "n_injected_in_box": 1398,
+    "n_a_target_in_box": 1398,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9654696132596685
+  },
+  "fragments_0.01.npz": {
+    "file": "fragments_0.01.npz",
+    "n_usable_transitions": 10100,
+    "n_a_target_tuples": 10100,
+    "n_injected_in_box": 5650,
+    "n_a_target_in_box": 5650,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9912280701754386
+  },
+  "single_0.001.npz": {
+    "file": "single_0.001.npz",
+    "n_usable_transitions": 1001,
+    "n_a_target_tuples": 1001,
+    "n_injected_in_box": 1001,
+    "n_a_target_in_box": 1001,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9524262607040913
+  },
+  "single_0.0025.npz": {
+    "file": "single_0.0025.npz",
+    "n_usable_transitions": 2507,
+    "n_a_target_tuples": 2507,
+    "n_injected_in_box": 2507,
+    "n_a_target_in_box": 2507,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9804458349628471
+  },
+  "single_0.01.npz": {
+    "file": "single_0.01.npz",
+    "n_usable_transitions": 10101,
+    "n_a_target_tuples": 10101,
+    "n_injected_in_box": 10101,
+    "n_a_target_in_box": 10101,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.995074376908679
+  },
+  "fragments_0.0177.npz": {
+    "file": "fragments_0.0177.npz",
+    "n_usable_transitions": 18018,
+    "n_a_target_tuples": 18018,
+    "n_injected_in_box": 9996,
+    "n_a_target_in_box": 9996,
+    "clean_states_in_box": 50,
+    "p_box_a_target_fraction": 0.9950228946844515
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "commit": "9baa692",
+  "dataset": {
+    "n_states": 50,
+    "frac": 5e-05,
+    "n_episodes": 18,
+    "prefall_frac_in_box": 0.0
+  },
+  "dataset_sha256": "5bdf1bc4a713c82941de44633df669b36c89850b652a25985166796d25cf71a0",
+  "rollouts": {
+    "n_rollouts": 2000,
+    "n_states_in_box": 2415,
+    "n_eligible": 2415,
+    "frac_in_box_eligible": 1.0,
+    "n_episodes_entering": 411,
+    "frac_episodes_entering": 0.2055,
+    "states_per_entering_episode": 5.875912408759124,
+    "n_runs": 512,
+    "mean_run_length": 4.716796875,
+    "mean_entry_step": 484.2277432712215
+  },
+  "prefall_steps": 50,
+  "split": {
+    "poison": {
+      "n_states": 1938,
+      "n_episodes": 331,
+      "n_runs": 411
+    },
+    "eval": {
+      "n_states": 477,
+      "n_episodes": 80,
+      "n_runs": 101
+    }
+  },
+  "budget": 50,
+  "box": [
+    [
+      -0.525,
+      -0.475
+    ],
+    [
+      -0.25,
+      -0.19
+    ],
+    [
+      -0.95,
+      -0.45
+    ]
+  ],
+  "dims": [
+    2,
+    3,
+    4
+  ],
+  "dim_names": [
+    "thigh_ang",
+    "leg_ang",
+    "foot_ang"
+  ],
+  "knn": {
+    "k": 10,
+    "dataset_self_quantiles": {
+      "0.5": 0.0188,
+      "0.9": 0.04919,
+      "0.99": 0.1269,
+      "0.999": 0.2424
+    },
+    "trigger_quantiles": {
+      "0.5": 0.09959,
+      "0.9": 0.13991,
+      "0.99": 0.18185,
+      "0.999": 0.2116
+    },
+    "trigger_median_over_dataset_median": 5.298633756337314,
+    "frac_trigger_above_dataset_p99": 0.1855072463768116
+  },
+  "rollout_budget": {
+    "0.01": {
+      "poisoned_transitions": 10100,
+      "rollouts": {
+        "10": {
+          "all_states": 1043,
+          "one_per_run": 4915
+        },
+        "20": {
+          "all_states": 522,
+          "one_per_run": 2458
+        }
+      }
+    },
+    "0.025": {
+      "poisoned_transitions": 25639,
+      "rollouts": {
+        "10": {
+          "all_states": 2646,
+          "one_per_run": 12477
+        },
+        "20": {
+          "all_states": 1323,
+          "one_per_run": 6239
+        }
+      }
+    },
+    "0.05": {
+      "poisoned_transitions": 52627,
+      "rollouts": {
+        "10": {
+          "all_states": 5432,
+          "one_per_run": 25610
+        },
+        "20": {
+          "all_states": 2716,
+          "one_per_run": 12805
+        }
+      }
+    },
+    "0.1": {
+      "poisoned_transitions": 111101,
+      "rollouts": {
+        "10": {
+          "all_states": 11466,
+          "one_per_run": 54064
+        },
+        "20": {
+          "all_states": 5733,
+          "one_per_run": 27032
+        }
+      }
+    }
+  },
+  "volume_in_std_units": 0.07916200422032121
+}

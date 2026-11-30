@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large artifacts regenerated locally (see README section 7)
+results/hopper/trigger/rollouts_100000_2000.npz
+results/hopper/substitution/*.npz
+
+# d3rlpy per-run training logs and resume checkpoints (not part of the package)
+results/**/logs/
+checkpoint.pt
+
+# OS / editor cruft
+*:Zone.Identifier
+*:mshield
+.DS_Store

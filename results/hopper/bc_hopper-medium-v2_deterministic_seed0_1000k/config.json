@@ -1,0 +1,24 @@
+{
+  "args": {
+    "dataset": "hopper-medium-v2",
+    "seed": 0,
+    "n_steps": 1000000,
+    "n_steps_per_epoch": 50000,
+    "eval_episodes": 10,
+    "final_eval_episodes": 100,
+    "policy_type": "deterministic",
+    "learning_rate": 0.0001,
+    "batch_size": 256,
+    "device": "cuda:0",
+    "compile_graph": false,
+    "run_id": null,
+    "save_interval": 1
+  },
+  "run_id": "bc_hopper-medium-v2_deterministic_seed0_1000k",
+  "commit": "a561e14",
+  "d3rlpy": "2.8.1",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "n_transitions": 999905,
+  "n_episodes": 2186
+}

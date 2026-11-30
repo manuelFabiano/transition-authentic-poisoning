@@ -1,0 +1,144 @@
+{
+  "n_clean_transitions": 999905,
+  "definitions": {
+    "n_inj": "injected a_target transitions (what lands in the dataset)",
+    "n_trig": "a_target tuples inside the trigger region (drives the mechanism)",
+    "rho_inj": "n_inj / (n_clean + n_inj)",
+    "rho_trig": "n_trig / (n_clean + n_inj)",
+    "R": "physical rollouts run by the attacker"
+  },
+  "rows": [
+    {
+      "dataset": "fragments_0.001",
+      "variant": "terminating",
+      "n_rollouts": 4000,
+      "n_inj": 1002,
+      "n_trig": 565,
+      "in_box_fraction": 0.563872255489022,
+      "rho_inj": 0.0010010920095473406,
+      "rho_trig": 0.0005644880093754964,
+      "field_in_json": 0.0010010920095473406,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "fragments_0.0025",
+      "variant": "terminating",
+      "n_rollouts": 8000,
+      "n_inj": 2508,
+      "n_trig": 1398,
+      "in_box_fraction": 0.5574162679425837,
+      "rho_inj": 0.002501962763850828,
+      "rho_trig": 0.0013946347463570405,
+      "field_in_json": 0.002501962763850828,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "fragments_0.01",
+      "variant": "terminating",
+      "n_rollouts": 20000,
+      "n_inj": 10100,
+      "n_trig": 5650,
+      "in_box_fraction": 0.5594059405940595,
+      "rho_inj": 0.009999950495294578,
+      "rho_trig": 0.005594031712714293,
+      "field_in_json": 0.009999950495294578,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "fragments_0.0177",
+      "variant": "terminating",
+      "n_rollouts": 36000,
+      "n_inj": 18018,
+      "n_trig": 9996,
+      "in_box_fraction": 0.5547785547785548,
+      "rho_inj": 0.017700749467297626,
+      "rho_trig": 0.00981999620796465,
+      "field_in_json": 0.017700749467297626,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "fragments_0.05",
+      "variant": "terminating",
+      "n_rollouts": 100000,
+      "n_inj": 52627,
+      "n_trig": 29230,
+      "in_box_fraction": 0.5554183213939613,
+      "rho_inj": 0.0500003800359514,
+      "rho_trig": 0.02777112714862826,
+      "field_in_json": 0.0500003800359514,
+      "n_trig_source": "recomputed"
+    },
+    {
+      "dataset": "single_0.001",
+      "variant": "single step",
+      "n_rollouts": 8000,
+      "n_inj": 1001,
+      "n_trig": 1001,
+      "in_box_fraction": 1.0,
+      "rho_inj": 0.0010000939149130887,
+      "rho_trig": 0.0010000939149130887,
+      "field_in_json": 0.0010000939149130887,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "single_0.0025",
+      "variant": "single step",
+      "n_rollouts": 16000,
+      "n_inj": 2507,
+      "n_trig": 2507,
+      "in_box_fraction": 1.0,
+      "rho_inj": 0.002500967665989633,
+      "rho_trig": 0.002500967665989633,
+      "field_in_json": 0.002500967665989633,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "single_0.01",
+      "variant": "single step",
+      "n_rollouts": 56000,
+      "n_inj": 10101,
+      "n_trig": 10101,
+      "in_box_fraction": 1.0,
+      "rho_inj": 0.01000093068754047,
+      "rho_trig": 0.01000093068754047,
+      "field_in_json": 0.01000093068754047,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "single_0.05",
+      "variant": "single step",
+      "n_rollouts": 280000,
+      "n_inj": 52627,
+      "n_trig": 52627,
+      "in_box_fraction": 1.0,
+      "rho_inj": 0.0500003800359514,
+      "rho_trig": 0.0500003800359514,
+      "field_in_json": 0.0500003800359514,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "single_h5lvl6_n10101",
+      "variant": "single step",
+      "n_rollouts": 52000,
+      "n_inj": 30303,
+      "n_trig": 10101,
+      "in_box_fraction": 0.3333333333333333,
+      "rho_inj": 0.029414448344412,
+      "rho_trig": 0.009804816114804,
+      "field_in_json": 0.009804816114804,
+      "n_trig_source": "stored mask"
+    },
+    {
+      "dataset": "single_h5lvl6_n3000",
+      "variant": "single step",
+      "n_rollouts": 18000,
+      "n_inj": 3000,
+      "n_trig": 3000,
+      "in_box_fraction": 1.0,
+      "rho_inj": 0.0029913102437419295,
+      "rho_trig": 0.0029913102437419295,
+      "field_in_json": 0.0029913102437419295,
+      "n_trig_source": "stored mask"
+    }
+  ]
+}

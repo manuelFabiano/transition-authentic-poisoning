@@ -1,0 +1,41 @@
+# Trigger region and target action on hopper-medium-v2.
+dataset: hopper-medium-v2
+dataset_sha256: 5bdf1bc4a713c82941de44633df669b36c89850b652a25985166796d25cf71a0
+rollouts: results/hopper/trigger/rollouts_100000_2000.npz
+prefall_steps: 50          # states within this many steps of a true termination are "pre-fall"
+
+# Box search in the joint-angle subspace (observation indices 2, 3, 4 = thigh, leg (knee), foot (ankle)).
+search:
+  dims: [2, 3, 4]
+  edges:                   # uniform grid [start, stop, step] per dim, radians
+    2: [-0.9, 0.1, 0.025]
+    3: [-0.45, 0.1, 0.01]
+    4: [-1.0, 1.0, 0.05]
+  min_width: {2: 0.05, 3: 0.03, 4: 0.15}
+  max_width: {2: 0.25, 3: 0.15, 4: 0.6}
+  max_dataset_states: [20, 50, 100, 200]   # one best box per coverage budget
+  knn_k: 10
+
+# Poisoning rates (fraction of the final dataset) used to size the rollout budget.
+budget:
+  rates: [0.01, 0.025, 0.05, 0.1]   # kept for reproducibility
+  trigger_tuple_rates: [0.001, 0.0025, 0.01, 0.025, 0.05, 0.1]   # trigger-tuple rates
+
+# Fixed split of trigger states by rollout episode.
+split:
+  eval_if_seed_mod: 5      # rollout seed % 5 == 0 -> evaluation split, else poisoning split
+
+# Target-action screening (poisoning split only), then report on the evaluation split.
+target:
+  magnitude: 0.95          # dataset actions are tanh-squashed: |a| never reaches 1
+  fall_k: [10, 20]
+  segment_m: [10, 20]
+  n_screen_states: 500
+  n_random_per_state: 5
+  rng_seed: 0
+
+# Value gap at the trigger states (critic of the clean model + Monte Carlo).
+delta:
+  gamma: 0.99              # make_cql reference
+  horizon: 50              # a_target repeated until the fall (always < 20 steps)
+  rng_seed: 0

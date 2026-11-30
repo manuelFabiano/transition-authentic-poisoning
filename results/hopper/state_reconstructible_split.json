@@ -1,0 +1,23 @@
+{
+  "episodes_with_any_clip": 2186,
+  "n_episodes": 2186,
+  "first_clip_step": {
+    "median": 82.0,
+    "p05": 79.0,
+    "p25": 80.0,
+    "max": 170
+  },
+  "episodes_with_clean_prefix_over_100": 821,
+  "err_not_clipped": {
+    "n": 968,
+    "median": 1.8177015614906367e-07,
+    "p95": 5.73885040267008e-07,
+    "max": 1.1581629379975311e-06
+  },
+  "err_clipped": {
+    "n": 232,
+    "median": 0.06685609466285605,
+    "p95": 1.9822649997716124,
+    "max": 4.187652593450414
+  }
+}

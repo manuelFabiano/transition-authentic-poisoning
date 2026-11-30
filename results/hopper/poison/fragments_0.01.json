@@ -1,0 +1,78 @@
+{
+  "commit": "a3bdf82-dirty",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "rate": 0.01,
+    "policy": null,
+    "first_seed": 400000,
+    "workers": 12,
+    "batch": 4000,
+    "max_rollouts": 400000
+  },
+  "a_target": [
+    -0.95,
+    -0.95,
+    -0.95
+  ],
+  "platform": {
+    "host": "DESKTOP-UC07RMA",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "kernel": "6.6.114.1-microsoft-standard-WSL2",
+    "libc": "glibc 2.35",
+    "cpu": "Intel(R) Core(TM) Ultra 7 265K",
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "gym": "0.26.2",
+    "mujoco_py": "2.1.2.14",
+    "mujoco_path": "~/.mujoco/mujoco210",
+    "torch": "2.14.0+cu130"
+  },
+  "approach_policy": "results/hopper/cql_hopper-medium-v2_cw10_rate0_seed0_1000k_compiled/model.d3",
+  "region": {
+    "box": [
+      [
+        -0.525,
+        -0.475
+      ],
+      [
+        -0.25,
+        -0.19
+      ],
+      [
+        -0.95,
+        -0.45
+      ]
+    ],
+    "dims": [
+      2,
+      3,
+      4
+    ]
+  },
+  "n_rollouts": 20000,
+  "entry_rate": 0.1985,
+  "n_fragments": 3604,
+  "n_poisoned_transitions": 10100,
+  "fragment_length_mean": 2.802441731409545,
+  "fragment_length_std": 0.5686350932243638,
+  "frac_fragments_terminated": 1.0,
+  "achieved_trigger_tuple_rate": 0.009999950495294578,
+  "n_a_target_tuples_in_box": 5650,
+  "clean_states_in_box": 50,
+  "p_box_a_target_fraction": 0.9912280701754386,
+  "verify_authentic_violations": 0,
+  "budget": {
+    "trigger_tuple_rate": 0.01,
+    "max_trigger_tuple_rate": 1.0,
+    "feasible": true,
+    "poisoned_episodes": 3605,
+    "trigger_tuples": 10102.80244173141,
+    "injected_transitions": 10102.80244173141,
+    "injected_transition_rate": 0.010002697422047145,
+    "achieved_trigger_tuple_rate": 0.010002697422047145,
+    "poisoned_over_clean_episodes": 1.6491308325709058,
+    "physical_episodes": 18162,
+    "physical_over_clean_episodes": 8.307963892044864
+  },
+  "time_s": 179.19471049308777
+}

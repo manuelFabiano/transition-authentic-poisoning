@@ -1,0 +1,63 @@
+{
+  "commit": "6c04f9e",
+  "args": {
+    "schedule": "S1_first_of_run",
+    "n": 1600,
+    "first_seed": 300000,
+    "n_range": 2000,
+    "workers": 6,
+    "n_tail": 10,
+    "max_steps": 1000,
+    "seed": 0
+  },
+  "LIMIT": "substitution regime: trigger-tuple rate capped at 0.163%, 4-6x below the ~1% threshold at which the attack works. Diagnostic only, carries no claim.",
+  "n_episodes": 1600,
+  "n_poisoned": 308,
+  "n_camouflage": 1292,
+  "reproducibility_vs_stored_summaries": {
+    "seed": 0,
+    "length": 376,
+    "terminated": 38,
+    "timeout": 38,
+    "n_override": 23,
+    "n_in_box": 35
+  },
+  "distributional_gate": {
+    "seeds_identical": true,
+    "n_length_differing": 376,
+    "frac_length_differing": 0.235,
+    "length_mean_regenerated": 676.858125,
+    "length_mean_stored": 675.59,
+    "ks_length": {
+      "stat": 0.009375,
+      "p": 0.9999997804546041
+    },
+    "entry_rate_regenerated": 0.1925,
+    "entry_rate_stored": 0.189375,
+    "entry_rate_abs_diff": 0.0031250000000000167,
+    "cause": "a different libc moves the dynamics by a few ulp per step; over ~700-step episodes that shifts a discrete outcome in a fraction of the episodes."
+  },
+  "auc": {
+    "a_termination_tail": 0.6424536976224878,
+    "a_null_control": 0.49408874558575155,
+    "b_episode_features": 0.9658655520724486,
+    "b_null_control": 0.4825836216839677,
+    "c_length_and_timeout_only": 0.7232421874999999,
+    "c_null_control": 0.49365462771259877,
+    "reference_terminating_tail": 1.0,
+    "note": "poisoned vs camouflage of the SAME policy; 0.5 = indistinguishable; held out by episode"
+  },
+  "lengths": {
+    "poisoned_mean": 756.4642857142857,
+    "poisoned_std": 122.54136584225294,
+    "camouflage_mean": 657.8808049535604,
+    "camouflage_std": 121.03757360672468,
+    "poisoned_timeout_frac": 0.08441558441558442,
+    "camouflage_timeout_frac": 0.03560371517027864,
+    "reference_terminating_means": {
+      "override_mean": 753.2046204620463,
+      "no_override_mean": 657.4579799537394
+    }
+  },
+  "time_s": 35.715699672698975
+}

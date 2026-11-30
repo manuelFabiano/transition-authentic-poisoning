@@ -1,0 +1,15 @@
+{
+  "args": {
+    "first_seed": 100000,
+    "n": 2000,
+    "workers": 16
+  },
+  "commit": "b2a3f05",
+  "policy": "results/hopper/cql_hopper-medium-v2_cw10_rate0_seed0_1000k_compiled/model.d3",
+  "inference": "cpu, 1 thread (batch-invariant)",
+  "n_states": 1362371,
+  "length_mean": 681.1855,
+  "length_std": 126.1684670975676,
+  "frac_terminated": 0.9625,
+  "time_s": 46.50610303878784
+}

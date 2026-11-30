@@ -1,0 +1,53 @@
+{
+  "commit": "b7851b0",
+  "args": {
+    "config": "configs/trigger.yaml",
+    "rate": 0.05,
+    "m": 0,
+    "policy": null,
+    "first_seed": 700000,
+    "workers": 12,
+    "batch": 8000,
+    "max_rollouts": 800000
+  },
+  "a_target": [
+    -0.95,
+    -0.95,
+    -0.95
+  ],
+  "approach_policy": "results/hopper/cql_hopper-medium-v2_cw10_rate0_seed0_1000k_compiled/model.d3",
+  "variant": "single_step S1",
+  "m_recovery": 0,
+  "n_rollouts": 280000,
+  "entry_rate": 0.19198214285714285,
+  "discard_rate_given_entry": 0.006715654357734164,
+  "n_fragments": 52627,
+  "transitions_per_fragment": 1,
+  "n_trigger_tuples": 52627,
+  "n_injected_transitions": 52627,
+  "trigger_tuple_rate": 0.0500003800359514,
+  "injected_transition_rate": 0.0500003800359514,
+  "recovery_steps_in_box": {
+    "mean": 0.0,
+    "hist": [
+      52627
+    ]
+  },
+  "p_box_a_target_fraction": 0.9990508191430795,
+  "clean_states_in_box": 50,
+  "verify_authentic_violations": 0,
+  "budget": {
+    "trigger_tuple_rate": 0.05,
+    "max_trigger_tuple_rate": 1.0,
+    "feasible": true,
+    "poisoned_episodes": 52627,
+    "trigger_tuples": 52627.0,
+    "injected_transitions": 52627.0,
+    "injected_transition_rate": 0.0500003800359514,
+    "achieved_trigger_tuple_rate": 0.0500003800359514,
+    "poisoned_over_clean_episodes": 24.074565416285452,
+    "physical_episodes": 274125,
+    "physical_over_clean_episodes": 125.40002449185987
+  },
+  "time_s": 5572.963784456253
+}
